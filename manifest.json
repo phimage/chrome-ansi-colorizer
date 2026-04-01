@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "ANSI Code Colorizer",
+  "version": "1.0.0",
+  "description": "Colorizes ANSI escape codes found in HTML code blocks",
+  "permissions": ["storage", "activeTab", "scripting", "tabs"],
+  "optional_host_permissions": ["<all_urls>"],
+  "host_permissions": ["*://github.com/*", "*://gitlab.com/*"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  }
+}
